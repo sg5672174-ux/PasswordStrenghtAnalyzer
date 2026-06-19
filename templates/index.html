@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Analyzer</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Password Strength Analyzer</h1>
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Enter your password"
+    >
+
+    <button onclick="togglePassword()">
+        Show / Hide Password
+    </button>
+
+    <div class="meter">
+        <div id="strength-bar"></div>
+    </div>
+
+    <h2 id="strength">Strength: -</h2>
+
+    <h3 id="score">Score: 0/100</h3>
+
+    <div id="feedback"></div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
